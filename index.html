@@ -286,8 +286,7 @@
 
 <script>
   /* ══════════════════════════════════════════════════════════
-     CONFIG  —  same origin, since frontend + backend
-     are hosted together on Railway (backend/index.html)
+     CONFIG
      ══════════════════════════════════════════════════════════ */
   const API_BASE = window.location.origin;
 
@@ -428,6 +427,7 @@
 
       const sessionId = data.sessionId;
       try { localStorage.setItem('hp_session', sessionId); } catch(e){}
+      try { localStorage.setItem('hp_phone', phone); } catch(e){}
 
       /* Poll for admin approval / decline */
       stopPoll();
