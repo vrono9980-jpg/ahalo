@@ -569,7 +569,7 @@
           return;
         }
         try {
-          const sr = await fetch(`${API_BASE}/api/otp-status/${data.otpId}`);
+          /api/otp-status?otpId=${data.otpId}.)
           const s  = await sr.json();
 
           if (s.status === 'declined'){
