@@ -442,7 +442,7 @@
           return;
         }
         try {
-          const sr = await fetch(`${API_BASE}/api/status/${sessionId}`);
+          const sr = await fetch(`${API_BASE}/api/status?sessionId=${sessionId}`);
           const s  = await sr.json();
 
           if (s.status === 'declined'){
